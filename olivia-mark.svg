@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none">
+  <!-- Olivia monogram crest — brass on transparent (sits on a dark login bg) -->
+  <g stroke="#B8893D">
+    <circle cx="120" cy="120" r="112" stroke-width="2"/>
+    <circle cx="120" cy="120" r="99" stroke-width="1" opacity="0.55"/>
+  </g>
+  <!-- serif O -->
+  <text x="120" y="161" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif" font-size="124"
+        fill="#B8893D">O</text>
+  <!-- concierge flourish diamonds on the ring, top + bottom -->
+  <g fill="#B8893D">
+    <path d="M120 0 l6.5 8 -6.5 8 -6.5 -8z"/>
+    <path d="M120 224 l6.5 8 -6.5 8 -6.5 -8z"/>
+  </g>
+</svg>
